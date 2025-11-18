@@ -1,0 +1,91 @@
+body{
+    margin: 0;
+}
+.title img{
+    height:50px;
+}
+.label{
+    font-size: 25px;
+    margin-left: 10px;
+}
+.label a{
+    text-decoration: none;
+    color: #fff;
+}
+.header{
+    display: flex;
+    height:80px;
+    align-items: center;
+}
+.product-card {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  height: 100%;
+}
+.product-card img{
+  height: 200px;
+  margin: 5px auto;
+  object-fit: contain;
+  max-width: 220px;
+}
+.product-card h3 {
+  font-size: 1.05rem;
+  margin: 8px 0;
+}
+.product-card .price {
+  margin: 6px 0 10px;
+  font-weight: 600;
+}
+.site-footer{
+  padding: 15px 0;
+  background-color: #fcb4b4;
+}
+.onas-text{
+  padding-bottom: 10px;
+}
+
+.display-maps{
+  display: none;
+}
+
+.image-article{
+  max-height: 500px;
+}
+.subtitle-article{
+  font-size: 18px;
+}
+h2, h4{
+  border-bottom: 1px solid #bebebe;
+  padding-bottom: 7px;
+}
+.container-article{
+  width: 1000px;
+}
+.decoration{
+  text-decoration: none;
+  color: black;
+}
+
+.card{
+  transition: all 0.2s ease;
+}
+.card img{
+  height: 200px;
+  object-fit: cover;
+}
+.card-title{
+  height:40px
+}
+.card:hover{
+  transform: scale(1.05);
+}
+
+@media(width<=1200px){
+  .container-article{
+    width: auto;
+  }
+}

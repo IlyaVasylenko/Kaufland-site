@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>O nás</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top">
+        <div class="container">
+            <div class="header">
+                <div class="title">
+                    <a href="./index.html">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kaufland_Deutschland.png" alt="">
+                    </a>
+                </div>
+                <div class="label"><a href="https://predajne.kaufland.sk/">Kaufland</a></div>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Prepnúť navigáciu">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="./onas.html">O nás</a></li>
+                <li class="nav-item"><a class="nav-link" href="#produkty">Produkty</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cennik">Cenník</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+            </ul>
+            </div>
+        </div>
+    </nav>
+    <section>
+        <div class="container">
+            <div class="head-img mt-3">
+                <img class="img-fluid" src="https://kaufland.media.schwarz/is/image/schwarz/hi-chronik-kaufland-predajna-2?JGstbGVnYWN5LW9uc2l0ZS02JA==" alt="">
+            </div>
+            <div class="py-4">
+                <h2>História a súčasnosť</h2>
+                <div class="row mt-3"> 
+                    <div class="col-12 col-md-6 onas-text">
+                    V januári 1968 otvorila naša spoločnosť prvú predajňu v meste Backnang, čím položila základný kameň úspešného obchodného príbehu. Dnes má Kaufland približne 1300 filiálok a 132 000 zamestnancov v ôsmich európskych krajinách. Nemecko, Poľsko, Česko, Rumunsko, Slovensko, Bulharsko, Chorvátsko či Moldavsko – všade sa Kaufland spája so špičkovou kvalitou, veľkým výberom, výhodnými cenami a jednoduchým nákupom. Po celom Slovensku má Kaufland 70 filiálok, v ktorých pracuje približne 6000 zamestnancov. Zákazníkom ponúka široký sortiment výrobkov dennej potreby. Dôraz je kladený najmä na čerstvé ovocie a zeleninu, mliečne produkty, ako aj mäso, údeniny, syry a ryby.
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <img class="img-fluid" src="https://kaufland.media.schwarz/is/image/schwarz/c-chronik-kaufland-budova?JGstbGVnYWN5LW9uc2l0ZS00JA==" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container py-4">
+            <h2>Naše predajne</h2>
+            <p>Vyberte vaše mesto</p>
+            <select id="city" class="form-select form-select-lg mb-3" aria-label="Large select example">
+                <option value="Bratislava">Bratislava</option>
+                <option value="Kosice">Kosice</option>
+                <option value="Presov">Prešov</option>
+                <option value="Zilina">Žilina</option>
+                <option value="Trnava">Trnava</option>
+            </select>
+            <div id="Bratislava" class="display-maps">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d81830.21295867414!2d16.935853958129886!3d48.165283957484974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476c8b8ac933d6fb%3A0xd207c8f0d6e52b19!2sKaufland!5e1!3m2!1sru!2ssk!4v1763411986739!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57868.16733696354!2d17.001490250001595!3d48.160436059845445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476c8ecfa252fc73%3A0x4f4ec0960ebf68ef!2sKaufland!5e1!3m2!1sru!2ssk!4v1763412708465!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57863.13583119337!2d17.0221960961332!3d48.164896286033084!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476c8f234cc10659%3A0xce45b01b8d8ce1d8!2sKaufland!5e1!3m2!1sru!2ssk!4v1763416947641!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div id="Kosice" class="display-maps">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24066.343581441375!2d21.205070358571948!3d48.71514068446434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ee01a25e8cd71%3A0x3bd43154a3131531!2sKaufland!5e1!3m2!1sru!2ssk!4v1763417213623!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24066.343581441375!2d21.205070358571948!3d48.71514068446434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ee0403a7d2069%3A0xa27ccfc19e6194ec!2sKaufland!5e1!3m2!1sru!2ssk!4v1763417232280!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24074.30140674397!2d21.233650088890073!3d48.69850337064422!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473f2075ee36b6e1%3A0xd42475c309765ee5!2sKaufland!5e1!3m2!1sru!2ssk!4v1763417245391!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div id="Presov" class="display-maps">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56931.43646111015!2d21.140273570249178!3d48.98554818828513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473eed0cf51668c9%3A0x6832967e207f2a6a!2sKaufland%20Presov-Sekcov!5e1!3m2!1sru!2ssk!4v1763420044823!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40256.60478434205!2d21.140273570249178!3d48.98554818828513!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ef29c8706cb4b%3A0xda28706c4dd50f7!2sKaufland%20Presov-Sidlisko%203!5e1!3m2!1sru!2ssk!4v1763420080819!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8458.424511028654!2d21.2433320715642!3d49.011946772126386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473eedb44eb31997%3A0xcf9bc0e155072e23!2sKaufland%20Presov-Lubotice!5e1!3m2!1sru!2ssk!4v1763420167023!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div id="Trnava" class="display-maps">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7104.882444794807!2d17.594237599107462!3d48.38313894454371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476b5f7cd6bf84c9%3A0xf35f195a356180bb!2sKaufland%20Trnava-V%C3%BDchod!5e1!3m2!1sru!2ssk!4v1763420401439!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20096.80723993069!2d17.58334889227939!3d48.38018804077382!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476b5fe483a04651%3A0x319494243b04ed6b!2skaufland!5e1!3m2!1sru!2ssk!4v1763420425862!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d20095.830343825073!2d17.55362883574783!3d48.382662461445086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sKaufland!5e1!3m2!1sru!2ssk!4v1763420442254!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div id="Zilina" class="display-maps">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3541.926199815322!2d18.75277866301629!3d49.213272353391844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sKaufland!5e1!3m2!1sru!2ssk!4v1763420302597!5m2!1sru!2ssk" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container text-center">
+            <p class="m-0">&copy; 2025 Kaufland</p>
+            <p class="m-0"><a href="#top">Naspäť hore</a></p>
+        </div>
+    </footer>
+<script>
+    let option = document.querySelector('#city')
+    let city = option.value 
+    let cityMaps = document.querySelector(`#${city}`)
+    let previousCity = ''
+
+    cityMaps.classList.toggle('display-maps')
+    previousCity = cityMaps
+
+    option.addEventListener('change', ()=>{
+       option = document.querySelector('#city')
+       city = option.value 
+       cityMaps = document.querySelector(`#${city}`)
+
+       cityMaps.classList.toggle('display-maps') 
+       previousCity.classList.toggle('display-maps') 
+       previousCity = cityMaps
+    })
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
