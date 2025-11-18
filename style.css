@@ -25,6 +25,7 @@ body{
   border-radius: 8px;
   padding: 12px;
   height: 100%;
+  transition: all 0.2s ease;
 }
 .product-card img{
   height: 200px;
@@ -84,6 +85,12 @@ h2, h4{
   transform: scale(1.05);
 }
 
+.product-card:hover{
+  transform: scale(1.02);
+}
+.carousel-inner{
+  padding: 15px 5px;
+}
 @media(width<=1200px){
   .container-article{
     width: auto;
